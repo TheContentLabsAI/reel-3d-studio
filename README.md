@@ -2,11 +2,15 @@
 
 **[Download the skill ZIP](Reel-3D-Studio.zip?raw=true)** · [Watch my Reel on Instagram](https://www.instagram.com/reel/DhEQYL5TSd1/) · [Download the MP4 (24 MB)](demo/Claude-Skills.mp4?raw=true)
 
-I made a Claude skill to make videos about making Claude skills. Somehow my hair became the longest part of the conversation.
+**Want the voices from my Reel?** I use **ElevenLabs** for expressive dialogue. I picked **Will** for my character and **Laura** for Claude.
+
+I’m an independent ElevenLabs affiliate and may earn a commission if you [sign up for ElevenLabs here](https://try.elevenlabs.io/wlybvu8eq2bx).
+
+**Already have an account?** [Connect it with the ElevenLabs CLI](source/ElevenLabs-CLI.md). You can also let the starter prompt walk you through setup, use your computer’s voices or bring your own recording.
 
 <a href="https://www.instagram.com/reel/DhEQYL5TSd1/"><img src="demo/studio.png" width="32%" alt="Drew asks Claude about the first video."> <img src="demo/voices.png" width="32%" alt="Claude remembers auditioning three different voices."> <img src="demo/skill.png" width="32%" alt="The animated screen shows the prompt for creating a reusable skill."></a>
 
-The Reel uses custom characters, an animated Claude interface and [ElevenLabs voices](#want-the-voices-from-the-reel). This ZIP gives you the workflow and Blender tools to make your own original short. My character models, voice recordings and editable episode are separate.
+The Reel uses custom characters, an animated Claude interface and ElevenLabs voices. This ZIP gives you the workflow and Blender tools to make your own original short. My character models, voice recordings and editable episode are separate.
 
 ## Make your first video
 
@@ -22,40 +26,30 @@ The Reel uses custom characters, an animated Claude interface and [ElevenLabs vo
 
 Your assistant needs permission to run local tools. Your account’s usage limits apply.
 
-### 2. Give it your idea
+### 2. Paste this starter prompt
 
-Replace the first line with one moment you want to animate. You can also paste a script.
+Replace the first line with your idea or script. Your assistant will help you choose the voices before it starts making the video.
 
 ```text
 My idea is [describe what happens and how it ends].
 
-Read SKILL.md in this folder. Check my setup and walk me through
-anything missing. Make an 8-second vertical 3D short with original
-characters, captions, computer voices and sound effects.
-Use no paid services. Give me the finished MP4 and show me where it is.
+Read SKILL.md and help me make a 30-second vertical 3D video (9:16).
+Start by asking which voices I want. If I choose ElevenLabs, walk
+me through the CLI setup and show me the lines and estimated credits
+before I approve a take. Create original characters, animate the
+scene, add captions and sound effects, and save the finished MP4
+in Films. Show me where to find it.
 ```
 
-### 3. Watch the first cut
+### 3. Pick your voices
 
-Review requests to run Blender and save files. If you installed Blender during setup, return to the same chat and say **Ready**. Open **Films** and play the MP4 in the newest take.
+- **ElevenLabs** · Say “Use ElevenLabs.” Your assistant checks the CLI and helps you sign in privately. Review the cast, lines, number of takes and estimated credits before approving audio.
+- **Computer voices** · Say “Use computer voices.” You can start without an ElevenLabs account.
+- **Your recordings** · Put your MP3 or WAV files in **Voices** and tell the assistant who’s speaking.
 
-Give one note at a time. Try “Hold on the reaction for half a second longer. Keep the voices and save a second cut.”
+### 4. Watch your first cut
 
-## Want the voices from the Reel?
-
-I used **Will** for my character and **Laura** for Claude. The first prompt uses voices already installed on your computer. To try my voice setup, paste this in the same chat.
-
-```text
-Help me use ElevenLabs. Check if Will and Laura are available.
-Show me which character gets each voice, the exact lines, number of
-takes and estimated credits. Wait for my approval before generating.
-Keep the effects, retime the animation to the new audio and save a
-separate MP4. If you can’t connect, walk me through importing MP3s.
-```
-
-Already have an account? Use it. You can also put your own WAV or MP3 files in a **Voices** folder and tell the assistant who’s speaking. Keep passwords and API keys out of chat.
-
-I’m an independent ElevenLabs affiliate and may earn a commission if you [sign up through my link](https://try.elevenlabs.io/wlybvu8eq2bx). [Voice setup guide](source/references/elevenlabs.md)
+Review the requests to run Blender and save files. Open **Films** and play the MP4 in the newest take. Try one note at a time, like “Hold on the reaction a little longer. Keep the voices and save a second cut.”
 
 ## The prompt from my Instagram caption
 

@@ -2,19 +2,13 @@
 
 Give one next step at a time. Preserve the brief, role assignments and budget. Check for tools yourself. Do not ask a beginner to type commands, inspect configuration, or report a tool list. Never read or display credential files, tokens or sign-in links containing secrets. Do not say a new sign-in was tested if you reused an existing session.
 
-## Find the shortest working path
+## Connect with the official CLI
 
-1. Check the current assistant for an authorized ElevenCreative speech tool. An agent-management connector alone cannot supply narration. Check for an official ElevenLabs CLI on PATH, in this project’s node_modules/.bin, or at an explicitly supplied trusted location. Do not search unrelated folders. Respect requests for offline checks only. If no connection is visible say “I can’t see a voice connection in this session.” Do not conclude they have no account.
-2. If no connection is visible, the first question is “Do you already have an ElevenLabs account, or would you like to create one?” If the answer is already known, skip it. For a new signup, show the disclosure and optional signup link in welcome.md before the click. Never auto-open it. Have them sign up in their own browser and reply “Ready.” Do not push an upgrade. If they have an account, skip signup. Offer the direct connection first, with a website download as the alternative.
-3. Explain the connection in one sentence. “I can help connect ElevenCreative so this assistant can request speech using your account. You’ll review access in your browser. Connecting won’t generate audio. Should I set it up?” Get permission before registering anything. Use the host's supported connection flow. For Claude's connector directory use Settings → Connectors → ElevenCreative → Connect if present. For a local assistant without the directory see below. Never assume a connection carries across apps.
-4. The member signs in privately, picks a workspace and reviews permissions. If the host needs manual authorization, explain that single action. Have them reply “Connected.” Verify voice access through a read-only lookup. Refresh the tool list or resume in the same project if required. If unavailable, offer the website path from sound.md. Do not ask them to troubleshoot the connector indefinitely.
-
-## Local connection details for the assistant
-
-Verify the current [ElevenCreative endpoint and permissions](https://elevenlabs.io/docs/eleven-creative/mcp). Use only https://api.elevenlabs.io/v1/mcp-creative for the default workspace, or the official region-specific address when applicable. Check the installed client’s help, policy and existing registrations first. Never replace a connection. Tell the member the scope before changes. Use the native authorization prompt where available. If a local CLI is needed, handle it for them after permission.
-- Claude Code with HTTP support: `claude mcp add --scope local --transport http elevencreative https://api.elevenlabs.io/v1/mcp-creative`. Use the client’s authentication UI if sign-in is pending.
-- Codex with HTTP support: `codex mcp add elevencreative --url https://api.elevenlabs.io/v1/mcp-creative`. This may register for the user across projects. If required use codex mcp login elevencreative. Keep authorization in the host or browser.
-- Existing signed-in official CLI: use its read-only voices search and user subscription get commands with narrow field projections. Only report availability, plan type and relevant limits. Do not run an onboarding test, change keys or log out.
+1. Follow the [first conversation](welcome.md) once. When the creator chooses ElevenLabs, keep their brief. Skip signup for an existing account. Never open affiliate links on their behalf.
+2. Check for the official CLI on PATH or in this project's local tools. Run `elevenlabs --version` to confirm it. For new installations use [the installation guide](../ElevenLabs-CLI.md). Choose one supported method based on tools already available. Explain the command and its scope, then ask before installing. Handle commands for the creator when authorized. Never install an extra package manager without consent.
+3. Check `elevenlabs auth status` privately. If needed, ask before running `elevenlabs auth login`. The creator signs in through their own browser. Check status again, keeping account details private. Never change existing credentials or log someone out. A CLI version alone does not establish a connection.
+4. Confirm read access by looking up voices with `elevenlabs voices search` and a narrow name projection. For Drew's setup check Will and Laura. Confirm the role mapping and resolve exact IDs privately. Do not generate a sample to check access. If the CLI is unavailable, offer an existing authorized speech connection or [website import](sound.md#website-walkthrough-when-the-member-chooses-it). An agent management connection alone does not establish speech access.
+5. For setup alone stop after reporting verified access and missing voices. Otherwise resume the original brief. Skip local speech tests when using ElevenLabs. Keep generation separate from setup.
 
 ## Before spending
 

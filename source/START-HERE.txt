@@ -1,23 +1,33 @@
 REEL 3D STUDIO
-Your first film in plain English
 
-1. Unzip the download. In the Claude Code or Codex desktop app, open the
-   folder containing this file and SKILL.md. Choose Local if asked.
-   Your assistant's account and usage limits apply. Keep the folder together.
+Want the voices from my Reel? I used ElevenLabs with Will for my
+character and Laura for Claude. I’m an independent ElevenLabs
+affiliate and may earn a commission if you sign up through this link.
+https://try.elevenlabs.io/wlybvu8eq2bx
 
-2. Replace the first line with your idea, then paste this in the chat.
+Already have an account? Skip signup. The starter prompt below can
+walk you through connecting it. For manual setup, open ElevenLabs-CLI.md.
+Computer voices and your own recordings work too.
+
+1. Open the unzipped folder containing SKILL.md in a local Claude Code
+   or Codex session on your computer. Keep all the files together.
+
+2. Replace the first line with your idea and paste this in the chat.
 
 My idea is [describe what happens and how it ends].
 
-Read SKILL.md in this folder. Check my setup and walk me through
-anything missing. Make an 8-second vertical 3D short with original
-characters, captions, computer voices and sound effects.
-Use no paid services. Give me the finished MP4 and show me where it is.
+Read SKILL.md and help me make a 30-second vertical 3D video (9:16).
+Start by asking which voices I want. If I choose ElevenLabs, walk
+me through the CLI setup and show me the lines and estimated credits
+before I approve a take. Create original characters, animate the
+scene, add captions and sound effects, and save the finished MP4
+in Films. Show me where to find it.
 
-3. If Blender is missing, install it from https://www.blender.org/download/
-   Open it once, return to the same chat and say “Ready.” Blender is free.
-   Review requests to run Blender and save files locally. Your movie goes
-   into Films. No video editor, terminal commands or manual export needed.
+3. Choose ElevenLabs, computer voices or your own recordings. Review
+   installation requests and sign in privately if needed. Never share
+   passwords or API keys in chat. If Blender is missing, install it from
+   https://www.blender.org/download/ and open it once. Reply “Ready”
+   in the same conversation. Check the finished MP4 in Films.
 
 WATCH THE ORIGINAL REEL
 https://www.instagram.com/reel/DhEQYL5TSd1/
@@ -25,33 +35,7 @@ Backup MP4 and setup guide at https://github.com/TheContentLabsAI/reel-3d-studio
 The Reel uses custom assets and an animated interface. This skill helps
 you make an original short in Blender.
 
-CHANGE THE VOICES
-Computer voices vary. If none are available, you can get captions and effects
-or supply a recording. To use your own voice, put a WAV or MP3 in the project
-and tell the assistant which character it belongs to.
-
-Want Drew’s voice setup? Drew is an independent ElevenLabs affiliate and
-may earn a commission if you sign up through this link.
-https://try.elevenlabs.io/wlybvu8eq2bx
-
-If you already have an account, skip signup. Paste this in the same chat.
-
-Drew used Will for his character and Laura for Claude.
-
-Help me use ElevenLabs. Check if Will and Laura are available.
-Show me which character gets each voice, the exact lines, number of
-takes and estimated credits. Wait for my approval before generating.
-Keep the effects, retime the animation to the new audio and save a
-separate MP4. If you can’t connect, walk me through importing MP3s.
-
-Sign in privately. Never paste a password or API key in chat. If the voice
-connection is unavailable, ask for the lines to paste into Text to Speech.
-Download each take from History into the Voices folder your assistant creates.
-Say “Ready. Mix the recordings and export a new MP4.”
-
-Free ElevenLabs speech is for noncommercial testing. Put elevenlabs.io in
-the title if sharing a free sample. For commercial use check the current terms,
-your rights to the voices and eligibility of the plan and model.
+Check your voice rights and plan before publishing a video.
 https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform
 
 Blender renders locally. Your assistant may process prompts and files online.
