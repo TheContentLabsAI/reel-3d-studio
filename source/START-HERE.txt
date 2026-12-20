@@ -5,20 +5,25 @@ Your first film in plain English
    folder containing this file and SKILL.md. Choose Local if asked.
    Your assistant's account and usage limits apply. Keep the folder together.
 
-2. Paste this into the chat.
+2. Replace the first line with your idea, then paste this in the chat.
 
-Read SKILL.md in this folder. Check my setup and guide me through anything missing. Make the avocado demo with computer voices, captions and sound effects. Use no paid services. Give me the finished MP4.
+My idea is [describe what happens and how it ends].
+
+Read SKILL.md in this folder. Check my setup and walk me through
+anything missing. Make an 8-second vertical 3D short with original
+characters, captions, computer voices and sound effects.
+Use no paid services. Give me the finished MP4 and show me where it is.
 
 3. If Blender is missing, install it from https://www.blender.org/download/
    Open it once, return to the same chat and say “Ready.” Blender is free.
    Review requests to run Blender and save files locally. Your movie goes
    into Films. No video editor, terminal commands or manual export needed.
 
-MAKE YOUR OWN
-Start with a small moment you can picture. Paste the prompt below, replacing
-the last sentence with your idea. You can also supply an exact script.
-
-Make a new 8-second vertical short with original characters, a new location, voices and sound effects. Give me an MP4. A tired alarm clock hires a rooster to cover its morning shift.
+WATCH THE ORIGINAL REEL
+https://www.instagram.com/reel/DhEQYL5TSd1/
+Backup MP4 and setup guide at https://github.com/TheContentLabsAI/reel-3d-studio
+The Reel uses custom assets and an animated interface. This skill helps
+you make an original short in Blender.
 
 CHANGE THE VOICES
 Computer voices vary. If none are available, you can get captions and effects
@@ -31,10 +36,16 @@ https://try.elevenlabs.io/wlybvu8eq2bx
 
 If you already have an account, skip signup. Paste this in the same chat.
 
-Keep the animation and effects. Use ElevenLabs with Will for the avocado and Laura for the seagull. Walk me through connecting my account. Show me the lines, number of takes and estimated credits before generating. Wait for my approval.
+Drew used Will for his character and Laura for Claude.
+
+Help me use ElevenLabs. Check if Will and Laura are available.
+Show me which character gets each voice, the exact lines, number of
+takes and estimated credits. Wait for my approval before generating.
+Keep the effects, retime the animation to the new audio and save a
+separate MP4. If you can’t connect, walk me through importing MP3s.
 
 Sign in privately. Never paste a password or API key in chat. If the voice
-connection is unavailable, ask for the two lines to paste into Text to Speech.
+connection is unavailable, ask for the lines to paste into Text to Speech.
 Download each take from History into the Voices folder your assistant creates.
 Say “Ready. Mix the recordings and export a new MP4.”
 

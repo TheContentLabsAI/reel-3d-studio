@@ -1,76 +1,80 @@
 # Reel 3D Studio
 
-**[Download Reel 3D Studio ZIP](Reel-3D-Studio.zip?raw=true)** · [Watch the demo MP4](demo/Avocado.mp4?raw=true) · [Inspect the skill](source/SKILL.md)
+**[Download the skill ZIP](Reel-3D-Studio.zip?raw=true)** · [Watch my Reel on Instagram](https://www.instagram.com/reel/DhEQYL5TSd1/) · [Download the MP4 (24 MB)](demo/Claude-Skills.mp4?raw=true)
 
-I gave an avocado six seconds of vacation. Watch his sunglasses when he realizes where he’s sitting.
+I made a Claude skill to make videos about making Claude skills. Somehow my hair became the longest part of the conversation.
 
-<img src="demo/vacation.png" width="32%" alt="The avocado says, I’m on vacation."> <img src="demo/seagull.png" width="32%" alt="The gull replies, You’re on toast."> <img src="demo/toast.png" width="32%" alt="The avocado’s glasses fly up as the gull bites the toast.">
+<a href="https://www.instagram.com/reel/DhEQYL5TSd1/"><img src="demo/studio.png" width="32%" alt="Drew asks Claude about the first video."> <img src="demo/voices.png" width="32%" alt="Claude remembers auditioning three different voices."> <img src="demo/skill.png" width="32%" alt="The animated screen shows the prompt for creating a reusable skill."></a>
 
-*Frames from the included demo. The sample MP4 uses computer voices, captions and sound effects. Your voices may sound different.*
+The Reel uses custom characters, an animated Claude interface and [ElevenLabs voices](#want-the-voices-from-the-reel). This ZIP gives you the workflow and Blender tools to make your own original short. My character models, voice recordings and editable episode are separate.
 
 ## Make your first video
 
-**On your phone?** Save this page and open it on your computer. You’ll need [Claude Code on desktop](https://code.claude.com/docs/en/desktop) or [Codex](https://developers.openai.com/codex/app/) with local file access. Your account’s usage limits apply.
+**On your phone?** Save this page and open it on your computer. If Instagram asks you to sign in, use the MP4 download above to watch the same cut.
 
-### 1. Get the files
+### 1. Open the skill
 
-[Download this ZIP](Reel-3D-Studio.zip?raw=true). On Mac, double-click it. On Windows, right-click and choose **Extract All**. Keep the files together.
+1. [Download the ZIP](Reel-3D-Studio.zip?raw=true). Double-click it on Mac or choose **Extract All** on Windows.
+2. Install [Blender](https://www.blender.org/download/) if you need it. Open it once. Blender renders the video on your computer.
+3. Open the folder containing **START-HERE.txt** and **SKILL.md** in one of these apps. Keep the scripts and references together.
+   - **[Claude Code](https://code.claude.com/docs/en/desktop)** · Use the Code tab and choose a local session.
+   - **[Codex](https://developers.openai.com/codex/app/)** · Open the folder as a local project and start a chat there.
 
-Install [Blender](https://www.blender.org/download/) if you don’t have it. Open it once. Blender is free and renders the movie on your computer.
+Your assistant needs permission to run local tools. Your account’s usage limits apply.
 
-### 2. Open the project
+### 2. Give it your idea
 
-- **Claude Code** · Open the Code tab, choose a local session and select the extracted folder.
-- **Codex** · Open the extracted folder as a local project and start a new chat there.
-
-Choose the folder where you see these files together. If you see just one more folder, open it.
-
-```text
-reel-3d-studio/
-├── START-HERE.txt
-├── SKILL.md
-├── scripts/
-└── references/
-```
-
-### 3. Copy this into the chat
+Replace the first line with one moment you want to animate. You can also paste a script.
 
 ```text
-Read SKILL.md in this folder. Check my setup and guide me through
-anything missing. Make the avocado demo with computer voices,
-captions and sound effects. Use no paid services.
-Give me the finished MP4 and show me where you saved it.
+My idea is [describe what happens and how it ends].
+
+Read SKILL.md in this folder. Check my setup and walk me through
+anything missing. Make an 8-second vertical 3D short with original
+characters, captions, computer voices and sound effects.
+Use no paid services. Give me the finished MP4 and show me where it is.
 ```
 
-Review any requests to run Blender and save files in this project. If you installed Blender during setup, return to the same chat and say **Ready**.
+### 3. Watch the first cut
 
-### 4. Play the result
+Review requests to run Blender and save files. If you installed Blender during setup, return to the same chat and say **Ready**. Open **Films** and play the MP4 in the newest take.
 
-Open **Films** in the project folder. Play the MP4 inside the newest take. You should see the avocado, hear the gull and catch the bite at the end. The [sample video](demo/Avocado.mp4?raw=true) shows what to look for.
+Give one note at a time. Try “Hold on the reaction for half a second longer. Keep the voices and save a second cut.”
 
-## Make it yours
+## Want the voices from the Reel?
 
-Keep the first sentence and replace the second with your own idea.
+I used **Will** for my character and **Laura** for Claude. The first prompt uses voices already installed on your computer. To try my voice setup, paste this in the same chat.
 
 ```text
-Make a new 8-second vertical short with original characters, captions,
-computer voices and sound effects. Save it as a new MP4 in Films.
-A tired alarm clock hires a rooster to cover its morning shift.
+Help me use ElevenLabs. Check if Will and Laura are available.
+Show me which character gets each voice, the exact lines, number of
+takes and estimated credits. Wait for my approval before generating.
+Keep the effects, retime the animation to the new audio and save a
+separate MP4. If you can’t connect, walk me through importing MP3s.
 ```
 
-Try one change at a time. For example, “Hold on the rooster’s face for half a second before it crows. Keep the same voices and save a second cut.”
+Already have an account? Use it. You can also put your own WAV or MP3 files in a **Voices** folder and tell the assistant who’s speaking. Keep passwords and API keys out of chat.
+
+I’m an independent ElevenLabs affiliate and may earn a commission if you [sign up through my link](https://try.elevenlabs.io/wlybvu8eq2bx). [Voice setup guide](source/references/elevenlabs.md)
+
+## The prompt from my Instagram caption
+
+When a chat gets you a result you like, use this to turn the process into a reusable skill.
+
+```text
+Turn everything we’ve learned in this conversation into a reusable skill.
+Include my preferences, workflow, examples, mistakes we corrected and how
+to consistently recreate the final result. Ask me any questions you need
+before building it.
+```
 
 ## Get unstuck
 
 | What happened | What to do |
 | --- | --- |
-| I got a script instead of a video. | Check that you opened a local folder. Ask “Can you see SKILL.md and scripts/avocado.py? Read them and run the demo here.” |
-| Blender is missing. | Install it, open it once and restart the desktop app. Reopen the same project and ask it to check again. |
-| The voices don’t work. | Ask for captions and effects only. You can also add your own WAV or MP3 to the folder and tell the assistant who’s speaking. |
+| I got a script instead of a video. | Ask “Can you see SKILL.md and scripts/check.py? Check Blender locally, then render my idea.” |
+| Blender is missing. | Install it, open it once, restart your desktop app and reopen the project. |
+| I can’t hear the voices. | Ask which voices passed the sound check. You can supply a recording or ask for captions and effects only. |
 | I can’t find the movie. | Ask “Show me the full path to the finished MP4 and verify it plays.” |
 
-**Optional voices.** The [voice guide](source/START-HERE.txt) includes my ElevenLabs affiliate link. I may earn a commission if you sign up. You can finish the demo without an account there.
-
-Keep personal files and account keys out of shared folders and chats. Your desktop assistant may process prompts and project files online.
-
-TheAutomationLabs · [Drew Rodriguez](https://www.instagram.com/imdrewrodriguez/)
+[Inspect the skill](source/SKILL.md) · TheAutomationLabs · [Drew Rodriguez](https://www.instagram.com/imdrewrodriguez/)
