@@ -28,22 +28,23 @@ Your assistant needs permission to run local tools. Your account’s usage limit
 
 ### 2. Paste this starter prompt
 
-Replace the first line with your idea or script. Your assistant will help you choose the voices before it starts making the video.
+Replace the first line with your idea or script. The prompt starts with ElevenLabs. For another option, replace the voice instructions with “Use computer voices” or “Use my recordings.”
 
 ```text
 My idea is [describe what happens and how it ends].
 
 Read SKILL.md and help me make a 30-second vertical 3D video (9:16).
-Start by asking which voices I want. If I choose ElevenLabs, walk
-me through the CLI setup and show me the lines and estimated credits
-before I approve a take. Create original characters, animate the
-scene, add captions and sound effects, and save the finished MP4
-in Films. Show me where to find it.
+Start with ElevenLabs for voices. Help me connect the CLI if needed.
+Show me the script, voices, model, number of takes and estimated
+credits. Wait for my approval before generating audio or retrying.
+Create original characters, animate the scene, add captions and
+sound effects, and save the finished MP4 in Films.
+Show me where to find it.
 ```
 
-### 3. Pick your voices
+### 3. Review your voices
 
-- **ElevenLabs** · Say “Use ElevenLabs.” Your assistant checks the CLI and helps you sign in privately. Review the cast, lines, number of takes and estimated credits before approving audio.
+- **ElevenLabs (default)** · Confirm you want to connect. Your assistant checks the CLI and helps you sign in privately. Review the cast, lines, number of takes and estimated credits before approving audio. Each retake needs your approval too.
 - **Computer voices** · Say “Use computer voices.” You can start without an ElevenLabs account.
 - **Your recordings** · Put your MP3 or WAV files in **Voices** and tell the assistant who’s speaking.
 

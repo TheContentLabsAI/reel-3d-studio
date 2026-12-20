@@ -1,4 +1,4 @@
 interface:
   display_name: "Reel 3D Studio"
   short_description: "Turn a story into a local Blender MP4 with sound"
-  default_prompt: "Use $reel-3d-studio to make a 30-second vertical 3D video (9:16) from my idea. Ask about voices first, guide me through ElevenLabs CLI setup if I choose it and get approval before spending credits. Deliver a captioned MP4 with sound."
+  default_prompt: "Use $reel-3d-studio to make a 30-second vertical 3D video (9:16) from my idea. Propose ElevenLabs first, guide me through CLI setup and ask for approval before generating voices or retrying. Deliver a captioned MP4 with sound."

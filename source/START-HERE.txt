@@ -7,7 +7,8 @@ https://try.elevenlabs.io/wlybvu8eq2bx
 
 Already have an account? Skip signup. The starter prompt below can
 walk you through connecting it. For manual setup, open ElevenLabs-CLI.md.
-Computer voices and your own recordings work too.
+For computer voices or your own recordings, replace the ElevenLabs
+instructions in the prompt with your choice.
 
 1. Open the unzipped folder containing SKILL.md in a local Claude Code
    or Codex session on your computer. Keep all the files together.
@@ -17,14 +18,15 @@ Computer voices and your own recordings work too.
 My idea is [describe what happens and how it ends].
 
 Read SKILL.md and help me make a 30-second vertical 3D video (9:16).
-Start by asking which voices I want. If I choose ElevenLabs, walk
-me through the CLI setup and show me the lines and estimated credits
-before I approve a take. Create original characters, animate the
-scene, add captions and sound effects, and save the finished MP4
-in Films. Show me where to find it.
+Start with ElevenLabs for voices. Help me connect the CLI if needed.
+Show me the script, voices, model, number of takes and estimated
+credits. Wait for my approval before generating audio or retrying.
+Create original characters, animate the scene, add captions and
+sound effects, and save the finished MP4 in Films.
+Show me where to find it.
 
-3. Choose ElevenLabs, computer voices or your own recordings. Review
-   installation requests and sign in privately if needed. Never share
+3. Review the cast and credits before approving a take or retry.
+   Check installation requests and sign in privately if needed. Never share
    passwords or API keys in chat. If Blender is missing, install it from
    https://www.blender.org/download/ and open it once. Reply “Ready”
    in the same conversation. Check the finished MP4 in Films.
