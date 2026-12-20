@@ -1,6 +1,10 @@
 # Reel 3D Studio
 
-**[Download the skill ZIP](Reel-3D-Studio.zip?raw=true)** · [Watch my Reel on Instagram](https://www.instagram.com/reel/DhEQYL5TSd1/) · [Download the MP4 (24 MB)](demo/Claude-Skills.mp4?raw=true)
+**[Download the skill ZIP](Reel-3D-Studio.zip?raw=true)** · **[Download the setup video (1:01)](tutorial/Reel-3D-Studio-Setup.mp4?raw=true)**
+
+Follow along on your computer. I’ll show you where to open the skill, what to paste into Codex and where to find your finished MP4.
+
+[Watch my Reel on Instagram](https://www.instagram.com/reel/DhEQYL5TSd1/) · [Download the original Reel (24 MB)](demo/Claude-Skills.mp4?raw=true)
 
 **Want the voices from my Reel?** I use **ElevenLabs** for expressive dialogue. I picked **Will** for my character and **Laura** for Claude.
 
@@ -14,7 +18,7 @@ The Reel uses custom characters, an animated Claude interface and ElevenLabs voi
 
 ## Make your first video
 
-**On your phone?** Save this page and open it on your computer. If Instagram asks you to sign in, use the MP4 download above to watch the same cut.
+**On your phone?** Save this page and open it on your computer. If Instagram asks you to sign in, download the original Reel above to watch the same cut.
 
 ### 1. Open the skill
 
@@ -28,7 +32,15 @@ Your assistant needs permission to run local tools. Your account’s usage limit
 
 ### 2. Paste this starter prompt
 
-Replace the first line with your idea or script. The prompt starts with ElevenLabs. For another option, replace the voice instructions with “Use computer voices” or “Use my recordings.”
+Copy the whole prompt below or open **START-HERE.txt** in the folder you unzipped. Replace the first line with your idea.
+
+To follow the tutorial, use this first line.
+
+> Make a cold brew ad for my café. Spin the cup.
+
+[Download the full café ad (30 seconds)](tutorial/Drift-Cold-Brew.mp4?raw=true). I used a custom Blender scene and instrumental music for this example. Your version will look different.
+
+The prompt starts with ElevenLabs. For another option, replace the voice instructions with “Use computer voices” or “Use my recordings.”
 
 ```text
 My idea is [describe what happens and how it ends].
@@ -50,7 +62,7 @@ Show me where to find it.
 
 ### 4. Watch your first cut
 
-Review the requests to run Blender and save files. Open **Films** and play the MP4 in the newest take. Try one note at a time, like “Hold on the reaction a little longer. Keep the voices and save a second cut.”
+Review the requests to run Blender and save files. Open **Films** and play the MP4 in the newest take. Try one note at a time, like “Keep the voices. Hold the logo longer. Save a second cut.”
 
 ## The prompt from my Instagram caption
 

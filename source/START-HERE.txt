@@ -1,5 +1,8 @@
 REEL 3D STUDIO
 
+Download the setup video (1:01, MP4)
+https://github.com/TheContentLabsAI/reel-3d-studio/raw/refs/heads/main/tutorial/Reel-3D-Studio-Setup.mp4
+
 Want the voices from my Reel? I used ElevenLabs with Will for my
 character and Laura for Claude. I’m an independent ElevenLabs
 affiliate and may earn a commission if you sign up through this link.
@@ -10,10 +13,16 @@ walk you through connecting it. For manual setup, open ElevenLabs-CLI.md.
 For computer voices or your own recordings, replace the ElevenLabs
 instructions in the prompt with your choice.
 
-1. Open the unzipped folder containing SKILL.md in a local Claude Code
-   or Codex session on your computer. Keep all the files together.
+1. Install Blender from https://www.blender.org/download/ and open it
+   once. Open the unzipped folder containing SKILL.md in a local
+   Claude Code or Codex session. Keep all the files together.
 
-2. Replace the first line with your idea and paste this in the chat.
+2. Copy the whole prompt below and paste it in the chat. Replace the
+   first line with your own idea or the one from the video.
+
+   “Make a cold brew ad for my café. Spin the cup.”
+
+STARTER PROMPT
 
 My idea is [describe what happens and how it ends].
 
@@ -27,9 +36,15 @@ Show me where to find it.
 
 3. Review the cast and credits before approving a take or retry.
    Check installation requests and sign in privately if needed. Never share
-   passwords or API keys in chat. If Blender is missing, install it from
-   https://www.blender.org/download/ and open it once. Reply “Ready”
-   in the same conversation. Check the finished MP4 in Films.
+   passwords or API keys in chat.
+
+4. Allow Blender to render. Open Films, then the newest take, and play
+   the MP4. To try a revision, use the same chat. For example,
+   “Keep the voices. Hold the logo longer. Save a second cut.”
+
+FULL CAFÉ AD (30 seconds, MP4)
+https://github.com/TheContentLabsAI/reel-3d-studio/raw/refs/heads/main/tutorial/Drift-Cold-Brew.mp4
+I used a custom Blender scene and instrumental music for this example.
 
 WATCH THE ORIGINAL REEL
 https://www.instagram.com/reel/DhEQYL5TSd1/
